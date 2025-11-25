@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+
+body{
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+        .kutu-baslik {
+            font-weight: bold;
+        }
+
+        .ornek {
+            width: 100px;
+            height: 30px;
+            color: white;
+            text-align: center;
+            background-color: rgb(11, 190, 190);
+            line-height: 30px;
+            border-radius: 4px;
+        }
+
+        .static {
+            position: static;
+        }
+        .kutu {
+            border:1px dotted black;
+            width: 300px;
+            height: 150px;
+            background-color: #f0f0f0;
+
+        }
+
+
+        .absolute{
+        background-color: tomato;
+        position: absolute;
+        top:0px;
+        right:0px;
+        }
+        .absolute-container{
+            position: relative;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h2>CSS Position Örneği</h2>
+    <div class="kutu">
+        <div class="kutu-baslik">Static</div>
+        <p>Yerinde durur, oynatılmaz</p>
+        <div class="ornek static">Static</div>
+    </div>
+
+
+    <h2>CSS Position Örneği</h2>
+    <div class="kutu absolute-container ">
+        <div class="kutu-baslik">absolute</div>
+        <p>relative olan ilk parentına göre hareket eder</p>
+        <div class="ornek absolute">absolute</div>
+    </div>
+ 
+    <h2>CSS Position Örneği</h2>
+    <div class="kutu">
+        <div class="kutu-baslik">Static</div>
+        <p>Yerinde durur, oynatılmaz</p>
+        <div class="ornek static">Static</div>
+    </div>
+
+
+    <h2>CSS Position Örneği</h2>
+    <div class="kutu absolute-container ">
+        <div class="kutu-baslik">absolute</div>
+        <p>relative olan ilk parentına göre hareket eder</p>
+        <div class="ornek absolute">absolute</div>
+    </div>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+.paragrafim{
+ background-color: aquamarine;
+
+}
+#paragrafim{
+   font-size: 20px;
+
+}
+h4 ~ p{
+  background-color: blue;
+
+}
